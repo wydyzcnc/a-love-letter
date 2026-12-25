@@ -12,6 +12,7 @@ import HomePage from '@/components/HomePage'
 import MusicPlayerPage from '@/components/MusicPlayerPage'
 import SnakeGamePage from '@/components/SnakeGamePage'
 import FlightGamePage from '@/components/FlightGamePage'
+import SnowChristmas from '@/components/zll/SnowChristmas'
 
 
 Vue.use(VueRouter)
@@ -85,6 +86,11 @@ const router = new VueRouter({
 				}
 			]
 		},
+		{
+			path: '/zll/1518',
+			name: 'SnowChristmas',
+			component: SnowChristmas
+		}
 	]
 });
 
